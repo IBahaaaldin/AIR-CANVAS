@@ -1,5 +1,7 @@
 # AIR CANVAS
 
+![A flower drawn with the neon brush](preview.webp)
+
 Browser-based hand-tracking drawing app. Draw in the air with your hand using the webcam — no stylus, no touch needed.
 
 ## Live Demo
