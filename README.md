@@ -46,7 +46,23 @@ Then open `http://localhost:3000`.
 
 ## Stack
 
-Vanilla HTML/CSS/JS — no build step, no dependencies.
+Vanilla HTML, CSS and JavaScript with no build step. Two libraries load from a CDN, so you need an internet connection: [MediaPipe Hands](https://github.com/google-ai-edge/mediapipe) for hand tracking and [Lucide](https://lucide.dev) for icons.
+
+## Project Structure
+
+```text
+index.html        Page and toolbar
+style.css
+js/main.js        Starts the app and connects the parts
+js/mediapipe.js   Camera and hand tracking
+js/gestures.js    Gesture detection
+js/drawing.js     Drawing strokes
+js/brushes.js     Brush types
+js/cursor.js      Cursor
+js/palette.js     Colours
+js/history.js     Undo and redo
+js/capture.js     Screenshot and recording
+```
 
 ## Author
 
